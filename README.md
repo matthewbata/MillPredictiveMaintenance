@@ -1,0 +1,1 @@
+Predictive Maintenance Model created for AI class, features a Binary XGBoost Decision Tree Model to predict if Failure will occur with given Mill conditions. Also predicts Failure Type (e.g Tool Wear Failure) using a Multiclass XGBoost Decision Tree Model
